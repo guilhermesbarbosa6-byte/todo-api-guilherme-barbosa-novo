@@ -45,4 +45,9 @@ if (dados.status !== undefined) tarefa.status = dados.status;
 return await atualizarTarefa(id, tarefa);
 }
 
-module.exports = {listarTarefas, buscarTarefaPorId, criarTarefa, atualizarParcialTarefa};
+async function deletarTarefa(id) {
+const [resultado] = await db.query("DELETE FROM tarefas WHERE id = ?", [id]);
+return resultado.affectedRows > 0;
+}
+
+module.exports = {listarTarefas, buscarTarefaPorId, criarTarefa, atualizarParcialTarefa, deletarTarefa};
