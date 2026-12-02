@@ -21,6 +21,7 @@ _(Sprint 2: uma linha para cada rota da API)_
 | GET | /tarefas | _(preencher)_ | 200 |
 
 ## Diagrama de classes
+<img width="348" height="182" alt="image" src="https://github.com/user-attachments/assets/e3806e06-7086-4f92-abb9-c3ae963109a7" />
 
 ![Diagrama de classes](docs/diagrama-classes.png)
 
@@ -34,11 +35,17 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 **Quadro no início:**
 
-![Quadro no início do Sprint 1](docs/sprint1-inicio.png)
+<img width="1849" height="822" alt="image" src="https://github.com/user-attachments/assets/b63068ad-60a2-4cda-b034-9ef4d0c19670" />
+
+
 
 **Quadro no fim:**
 
-![Quadro no fim do Sprint 1](docs/sprint1-fim.png)
+
+
+<img width="1849" height="822" alt="image" src="https://github.com/user-attachments/assets/edd52dfe-4e05-4abd-9e0f-27d8d24b9a91" />
+
+
 
 **Placar do `npm run conferir`:** Sprint 1: _(preencher)_ de 14 · Bônus: _(preencher)_ de 5
 
