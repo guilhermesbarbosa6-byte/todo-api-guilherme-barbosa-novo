@@ -24,7 +24,7 @@ async function criar(req, res) {
   }
 
   const novaTarefa = await tarefaService.criarTarefa(req.body);
-  res.status(400).json(novaTarefa);
+  res.status(201).json(novaTarefa);
 }
 
 async function atualizar(req, res) {
