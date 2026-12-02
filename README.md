@@ -35,7 +35,7 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 **Quadro no início:**
 
-<img width="1849" height="822" alt="image" src="https://github.com/user-attachments/assets/b63068ad-60a2-4cda-b034-9ef4d0c19670" />
+<img width="1357" height="893" alt="image" src="https://github.com/user-attachments/assets/0496243e-f78a-4715-8908-d28c4ceeabf6" />
 
 
 
