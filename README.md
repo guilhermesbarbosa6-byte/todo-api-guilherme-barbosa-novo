@@ -66,17 +66,18 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 **Quadro no início:**
 
-![Quadro no início do Sprint 2](docs/sprint2-inicio.png)
+<img width="1912" height="861" alt="image" src="https://github.com/user-attachments/assets/74ec0826-c037-4c08-8580-455f9090496d" />
+
+
 
 **Quadro no fim:**
+<img width="921" height="820" alt="image" src="https://github.com/user-attachments/assets/621999c5-022c-4edf-b012-cbe8b8007c02" />
 
-![Quadro no fim do Sprint 2](docs/sprint2-fim.png)
 
-**Placar do `npm run conferir`:** Sprint 1: __ 14
-de 14 · Sprint 2: _8_ de 8 · Bônus: _(preencher)_ de 5
+**Placar do `npm run conferir`:** Sprint 1: 14 de 14 · Sprint 2: 8 de 8 · Bônus: 5 de 5
 
 ## Reflexão final
 
-- **O que aprendi:** _(preencher)_
-- **O que foi mais difícil:** _(preencher)_
-- **O que eu faria diferente:** _(preencher)_
+- **O que aprendi:** Aprendi a relacionar o que eu errei, encontrar meus erros e fazer uma API do zero.
+- **O que foi mais difícil:** Procurar meus erros e dar os commits
+- **O que eu faria diferente:** desde o começo eu deveria ter lido o enunciado melhor e ter dado os commits certinho
