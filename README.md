@@ -47,7 +47,7 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 
 
-**Placar do `npm run conferir`:** Sprint 1: _14_ de 14 · Bônus: _14_ de 5
+**Placar do `npm run conferir`:** Sprint 1: _14_ de 14 · Bônus: _2_ de 5
 
 ## Sprint 2 — Categorias e relacionamento
 
